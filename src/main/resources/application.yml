@@ -1,0 +1,6 @@
+car-rental:
+    fleet:
+        capacity:
+            SEDAN: 3
+            SUV: 2
+            VAN: 1
